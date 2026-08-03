@@ -1,0 +1,22 @@
+============================================================
+                   PoC Evaluation Summary                   
+============================================================
+Total Cases Evaluated: 230
+Total Successful Repairs: 152
+Overall Pass Rate: 66.09%
+------------------------------------------------------------
+Success Breakdown by Language:
+  - Go: 54
+  - JavaScript: 53
+  - Python: 45
+============================================================
+
+============================================================
+                      Failure Analysis                      
+============================================================
+- Go_validation_fail: 29
+- JavaScript_RuntimeError: 5
+- JavaScript_validation_fail: 19
+- Python_RuntimeError: 1
+- Python_compilation_fail: 1
+- Python_validation_fail: 23

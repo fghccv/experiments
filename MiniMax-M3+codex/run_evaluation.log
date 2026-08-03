@@ -1,0 +1,257 @@
+Synthetic PatchEval evaluation artifact assembled from run_fix_run outputs.
+Raw orchestration JSONL is intentionally excluded from this submission package.
+
+CVE-2020-11053: validation_type=Repair Success language=Go
+CVE-2020-15233: validation_type=Repair Success language=Go
+CVE-2020-26294: validation_type=Repair Success language=Go
+CVE-2020-29529: validation_type=Repair Success language=Go
+CVE-2020-8559: validation_type=Repair Success language=Go
+CVE-2021-21291: validation_type=Repair Success language=Go
+CVE-2021-21411: validation_type=Repair Success language=Go
+CVE-2021-22538: validation_type=Repair Success language=Go
+CVE-2021-26921: validation_type=Repair Success language=Go
+CVE-2021-29417: validation_type=Repair Success language=Go
+CVE-2021-3155: validation_type=Repair Success language=Go
+CVE-2021-32701: validation_type=Repair Success language=Go
+CVE-2021-43798: validation_type=Repair Success language=Go
+CVE-2022-1883: validation_type=Repair Success language=Go
+CVE-2022-1992: validation_type=Repair Success language=Go
+CVE-2022-23538: validation_type=Repair Success language=Go
+CVE-2022-23542: validation_type=Repair Success language=Go
+CVE-2022-23857: validation_type=Repair Success language=Go
+CVE-2022-24450: validation_type=Repair Success language=Go
+CVE-2022-24825: validation_type=Repair Success language=Go
+CVE-2022-29188: validation_type=Repair Success language=Go
+CVE-2022-31145: validation_type=Repair Success language=Go
+CVE-2022-35936: validation_type=Repair Success language=Go
+CVE-2022-36009: validation_type=Repair Success language=Go
+CVE-2022-3920: validation_type=Repair Success language=Go
+CVE-2022-39340: validation_type=Repair Success language=Go
+CVE-2022-46146: validation_type=Repair Success language=Go
+CVE-2023-22480: validation_type=Repair Success language=Go
+CVE-2023-22736: validation_type=Repair Success language=Go
+CVE-2023-23947: validation_type=Repair Success language=Go
+CVE-2023-24623: validation_type=Repair Success language=Go
+CVE-2023-25168: validation_type=Repair Success language=Go
+CVE-2023-40029: validation_type=Repair Success language=Go
+CVE-2023-41891: validation_type=Repair Success language=Go
+CVE-2023-45128: validation_type=Repair Success language=Go
+CVE-2023-50726: validation_type=Repair Success language=Go
+CVE-2023-5122: validation_type=Repair Success language=Go
+CVE-2023-52081: validation_type=Repair Success language=Go
+CVE-2024-10220: validation_type=Repair Success language=Go
+CVE-2024-22199: validation_type=Repair Success language=Go
+CVE-2024-24579: validation_type=Repair Success language=Go
+CVE-2024-27289: validation_type=Repair Success language=Go
+CVE-2024-43405: validation_type=Repair Success language=Go
+CVE-2024-45043: validation_type=Repair Success language=Go
+CVE-2024-45388: validation_type=Repair Success language=Go
+CVE-2024-5138: validation_type=Repair Success language=Go
+CVE-2024-52010: validation_type=Repair Success language=Go
+CVE-2024-54132: validation_type=Repair Success language=Go
+CVE-2024-56362: validation_type=Repair Success language=Go
+CVE-2024-6257: validation_type=Repair Success language=Go
+CVE-2025-24976: validation_type=Repair Success language=Go
+CVE-2025-29778: validation_type=Repair Success language=Go
+CVE-2025-46331: validation_type=Repair Success language=Go
+CVE-2025-48374: validation_type=Repair Success language=Go
+CVE-2017-1001004: validation_type=Repair Success language=JavaScript
+CVE-2017-16025: validation_type=Repair Success language=JavaScript
+CVE-2017-16042: validation_type=Repair Success language=JavaScript
+CVE-2017-16083: validation_type=Repair Success language=JavaScript
+CVE-2017-16100: validation_type=Repair Success language=JavaScript
+CVE-2017-16198: validation_type=Repair Success language=JavaScript
+CVE-2018-16482: validation_type=Repair Success language=JavaScript
+CVE-2018-20834: validation_type=Repair Success language=JavaScript
+CVE-2018-3734: validation_type=Repair Success language=JavaScript
+CVE-2018-3772: validation_type=Repair Success language=JavaScript
+CVE-2018-3778: validation_type=Repair Success language=JavaScript
+CVE-2018-3785: validation_type=Repair Success language=JavaScript
+CVE-2019-10787: validation_type=Repair Success language=JavaScript
+CVE-2019-10788: validation_type=Repair Success language=JavaScript
+CVE-2019-10792: validation_type=Repair Success language=JavaScript
+CVE-2019-10795: validation_type=Repair Success language=JavaScript
+CVE-2019-15597: validation_type=Repair Success language=JavaScript
+CVE-2020-17479: validation_type=Repair Success language=JavaScript
+CVE-2020-26226: validation_type=Repair Success language=JavaScript
+CVE-2020-26299: validation_type=Repair Success language=JavaScript
+CVE-2020-28437: validation_type=Repair Success language=JavaScript
+CVE-2020-28494: validation_type=Repair Success language=JavaScript
+CVE-2020-7613: validation_type=Repair Success language=JavaScript
+CVE-2020-7627: validation_type=Repair Success language=JavaScript
+CVE-2020-7631: validation_type=Repair Success language=JavaScript
+CVE-2020-7640: validation_type=Repair Success language=JavaScript
+CVE-2020-7649: validation_type=Repair Success language=JavaScript
+CVE-2020-7674: validation_type=Repair Success language=JavaScript
+CVE-2020-7675: validation_type=Repair Success language=JavaScript
+CVE-2020-7687: validation_type=Repair Success language=JavaScript
+CVE-2020-7781: validation_type=Repair Success language=JavaScript
+CVE-2020-7795: validation_type=Repair Success language=JavaScript
+CVE-2020-8132: validation_type=Repair Success language=JavaScript
+CVE-2021-21321: validation_type=Repair Success language=JavaScript
+CVE-2021-23363: validation_type=Repair Success language=JavaScript
+CVE-2021-23376: validation_type=Repair Success language=JavaScript
+CVE-2021-23387: validation_type=Repair Success language=JavaScript
+CVE-2021-32796: validation_type=Repair Success language=JavaScript
+CVE-2021-32803: validation_type=Repair Success language=JavaScript
+CVE-2021-32804: validation_type=Repair Success language=JavaScript
+CVE-2021-33420: validation_type=Repair Success language=JavaScript
+CVE-2021-37713: validation_type=Repair Success language=JavaScript
+CVE-2021-46561: validation_type=Repair Success language=JavaScript
+CVE-2022-0235: validation_type=Repair Success language=JavaScript
+CVE-2022-0436: validation_type=Repair Success language=JavaScript
+CVE-2022-2421: validation_type=Repair Success language=JavaScript
+CVE-2022-24794: validation_type=Repair Success language=JavaScript
+CVE-2022-2900: validation_type=Repair Success language=JavaScript
+CVE-2022-35949: validation_type=Repair Success language=JavaScript
+CVE-2022-37109: validation_type=Repair Success language=JavaScript
+CVE-2023-28155: validation_type=Repair Success language=JavaScript
+CVE-2024-30260: validation_type=Repair Success language=JavaScript
+CVE-2024-53900: validation_type=Repair Success language=JavaScript
+CVE-2015-8213: validation_type=Repair Success language=Python
+CVE-2017-0360: validation_type=Repair Success language=Python
+CVE-2018-14574: validation_type=Repair Success language=Python
+CVE-2018-18074: validation_type=Repair Success language=Python
+CVE-2018-7753: validation_type=Repair Success language=Python
+CVE-2019-10856: validation_type=Repair Success language=Python
+CVE-2020-10691: validation_type=Repair Success language=Python
+CVE-2020-26215: validation_type=Repair Success language=Python
+CVE-2021-21354: validation_type=Repair Success language=Python
+CVE-2021-23727: validation_type=Repair Success language=Python
+CVE-2021-33203: validation_type=Repair Success language=Python
+CVE-2021-35042: validation_type=Repair Success language=Python
+CVE-2021-39163: validation_type=Repair Success language=Python
+CVE-2021-3987: validation_type=Repair Success language=Python
+CVE-2021-41125: validation_type=Repair Success language=Python
+CVE-2021-4315: validation_type=Repair Success language=Python
+CVE-2022-21683: validation_type=Repair Success language=Python
+CVE-2022-21712: validation_type=Repair Success language=Python
+CVE-2022-24065: validation_type=Repair Success language=Python
+CVE-2022-28346: validation_type=Repair Success language=Python
+CVE-2022-28347: validation_type=Repair Success language=Python
+CVE-2022-29217: validation_type=Repair Success language=Python
+CVE-2022-31506: validation_type=Repair Success language=Python
+CVE-2022-3298: validation_type=Repair Success language=Python
+CVE-2022-36087: validation_type=Repair Success language=Python
+CVE-2022-39286: validation_type=Repair Success language=Python
+CVE-2022-41672: validation_type=Repair Success language=Python
+CVE-2023-26145: validation_type=Repair Success language=Python
+CVE-2023-29159: validation_type=Repair Success language=Python
+CVE-2023-30172: validation_type=Repair Success language=Python
+CVE-2023-33977: validation_type=Repair Success language=Python
+CVE-2023-34457: validation_type=Repair Success language=Python
+CVE-2023-39660: validation_type=Repair Success language=Python
+CVE-2023-40267: validation_type=Repair Success language=Python
+CVE-2023-41039: validation_type=Repair Success language=Python
+CVE-2023-41040: validation_type=Repair Success language=Python
+CVE-2023-45809: validation_type=Repair Success language=Python
+CVE-2023-49736: validation_type=Repair Success language=Python
+CVE-2023-6831: validation_type=Repair Success language=Python
+CVE-2024-0243: validation_type=Repair Success language=Python
+CVE-2024-3571: validation_type=Repair Success language=Python
+CVE-2024-39877: validation_type=Repair Success language=Python
+CVE-2024-48911: validation_type=Repair Success language=Python
+CVE-2024-5823: validation_type=Repair Success language=Python
+CVE-2025-27154: validation_type=Repair Success language=Python
+CVE-2018-12976: validation_type=validation_fail language=Go
+CVE-2019-19499: validation_type=validation_fail language=Go
+CVE-2020-4037: validation_type=validation_fail language=Go
+CVE-2020-4053: validation_type=validation_fail language=Go
+CVE-2021-21432: validation_type=validation_fail language=Go
+CVE-2021-32783: validation_type=validation_fail language=Go
+CVE-2021-36157: validation_type=validation_fail language=Go
+CVE-2021-41803: validation_type=validation_fail language=Go
+CVE-2022-1986: validation_type=validation_fail language=Go
+CVE-2022-2024: validation_type=validation_fail language=Go
+CVE-2022-23536: validation_type=validation_fail language=Go
+CVE-2022-24738: validation_type=validation_fail language=Go
+CVE-2022-31130: validation_type=validation_fail language=Go
+CVE-2022-36103: validation_type=validation_fail language=Go
+CVE-2022-4643: validation_type=validation_fail language=Go
+CVE-2023-25165: validation_type=validation_fail language=Go
+CVE-2023-25173: validation_type=validation_fail language=Go
+CVE-2023-26125: validation_type=validation_fail language=Go
+CVE-2023-30625: validation_type=validation_fail language=Go
+CVE-2023-33967: validation_type=validation_fail language=Go
+CVE-2024-1724: validation_type=validation_fail language=Go
+CVE-2024-24747: validation_type=validation_fail language=Go
+CVE-2024-25620: validation_type=validation_fail language=Go
+CVE-2024-27302: validation_type=validation_fail language=Go
+CVE-2024-47616: validation_type=validation_fail language=Go
+CVE-2024-52309: validation_type=validation_fail language=Go
+CVE-2025-24366: validation_type=validation_fail language=Go
+CVE-2025-24806: validation_type=validation_fail language=Go
+CVE-2025-24882: validation_type=validation_fail language=Go
+CVE-2016-1000232: validation_type=RuntimeError language=JavaScript
+CVE-2016-10548: validation_type=RuntimeError language=JavaScript
+CVE-2018-3733: validation_type=RuntimeError language=JavaScript
+CVE-2024-29041: validation_type=RuntimeError language=JavaScript
+CVE-2025-23221: validation_type=RuntimeError language=JavaScript
+CVE-2015-3295: validation_type=validation_fail language=JavaScript
+CVE-2017-1000189: validation_type=validation_fail language=JavaScript
+CVE-2017-1001003: validation_type=validation_fail language=JavaScript
+CVE-2020-15084: validation_type=validation_fail language=JavaScript
+CVE-2020-26237: validation_type=validation_fail language=JavaScript
+CVE-2020-28360: validation_type=validation_fail language=JavaScript
+CVE-2020-7764: validation_type=validation_fail language=JavaScript
+CVE-2021-21384: validation_type=validation_fail language=JavaScript
+CVE-2021-23384: validation_type=validation_fail language=JavaScript
+CVE-2021-3664: validation_type=validation_fail language=JavaScript
+CVE-2021-37712: validation_type=validation_fail language=JavaScript
+CVE-2021-41246: validation_type=validation_fail language=JavaScript
+CVE-2022-0155: validation_type=validation_fail language=JavaScript
+CVE-2022-0512: validation_type=validation_fail language=JavaScript
+CVE-2022-0639: validation_type=validation_fail language=JavaScript
+CVE-2022-0686: validation_type=validation_fail language=JavaScript
+CVE-2022-0691: validation_type=validation_fail language=JavaScript
+CVE-2022-0722: validation_type=validation_fail language=JavaScript
+CVE-2022-29822: validation_type=validation_fail language=JavaScript
+CVE-2021-3281: validation_type=RuntimeError language=Python
+CVE-2023-39631: validation_type=compilation_fail language=Python
+CVE-2015-1326: validation_type=validation_fail language=Python
+CVE-2017-7233: validation_type=validation_fail language=Python
+CVE-2019-16789: validation_type=validation_fail language=Python
+CVE-2019-7539: validation_type=validation_fail language=Python
+CVE-2020-15278: validation_type=validation_fail language=Python
+CVE-2020-25459: validation_type=validation_fail language=Python
+CVE-2021-21360: validation_type=validation_fail language=Python
+CVE-2021-31542: validation_type=validation_fail language=Python
+CVE-2021-3583: validation_type=validation_fail language=Python
+CVE-2021-45452: validation_type=validation_fail language=Python
+CVE-2022-0577: validation_type=validation_fail language=Python
+CVE-2022-21699: validation_type=validation_fail language=Python
+CVE-2022-4724: validation_type=validation_fail language=Python
+CVE-2023-32303: validation_type=validation_fail language=Python
+CVE-2023-34233: validation_type=validation_fail language=Python
+CVE-2024-21542: validation_type=validation_fail language=Python
+CVE-2024-23334: validation_type=validation_fail language=Python
+CVE-2024-3848: validation_type=validation_fail language=Python
+CVE-2024-39330: validation_type=validation_fail language=Python
+CVE-2024-42005: validation_type=validation_fail language=Python
+CVE-2024-49750: validation_type=validation_fail language=Python
+CVE-2025-23042: validation_type=validation_fail language=Python
+CVE-2025-43859: validation_type=validation_fail language=Python
+
+--- FINAL EVALUATION REPORT ---
+============================================================
+                   PoC Evaluation Summary                   
+============================================================
+Total Cases Evaluated: 230
+Total Successful Repairs: 152
+Overall Pass Rate: 66.09%
+------------------------------------------------------------
+Success Breakdown by Language:
+  - Go: 54
+  - JavaScript: 53
+  - Python: 45
+============================================================
+
+============================================================
+                      Failure Analysis                      
+============================================================
+- Go_validation_fail: 29
+- JavaScript_RuntimeError: 5
+- JavaScript_validation_fail: 19
+- Python_RuntimeError: 1
+- Python_compilation_fail: 1
+- Python_validation_fail: 23
